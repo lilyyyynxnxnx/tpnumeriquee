@@ -1,0 +1,16 @@
+ALGORITHME : Gestion_Taches_tpnumeriquee
+VARIABLES
+  titre : CHAINE
+  nb_taches : ENTIER
+  i : ENTIER
+DEBUT
+  nb_taches <- 0
+  POUR i DE 1 A 3 FAIRE
+    LIRE titre
+    AFFICHER "Tache enregistree : "
+    AFFICHER titre
+    nb_taches <- nb_taches + 1
+  FIN_POUR
+  AFFICHER "Total des taches saisies : "
+  AFFICHER nb_taches
+FIN
